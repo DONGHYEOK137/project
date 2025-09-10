@@ -32,3 +32,10 @@
         chdir: "{{ repo_dir }}"
       ignore_errors: yes
 
+    - name: main
+      ansible.builtin.command:
+        cmd: git branch -M main
+        chdir: "{{ repo_dir }}"
+
+
+
