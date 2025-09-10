@@ -1,0 +1,7 @@
+---
+- name: new role
+  hosts: webservers
+  tasks:
+    - name: apache role test
+      ansible.builtin.include_role:
+        name: apache
