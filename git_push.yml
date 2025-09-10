@@ -37,5 +37,10 @@
         cmd: git branch -M main
         chdir: "{{ repo_dir }}"
 
+    - name: Remote
+      ansible.builtin.command:
+        cmd: git remote add origin "{{ git_remote_url }}"
+        chdir: "{{ repo_dir }}"
+      ignore_errors: yes
 
 
